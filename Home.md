@@ -18,8 +18,10 @@
 
 ### `GET /futures/{stock}`
 
-- Desc: stock의 요청된 기간의 가격 정보를 반환
-- Param: start_date, end_date
+- Desc: stock의 한 달 가격 정보를 반환
 - Return Type: **Futures** Array
 
-> Param을 전달하지 않을 경우 한 달 가격 정보를 반환
+### `GET /futures/{stock}/{start_date}/{end_date}`
+
+- Desc: stock의 요청된 기간의 가격 정보를 반환
+- Return Type: **Futures** Array
