@@ -1,6 +1,18 @@
 주기적으로 옥수수, 콩 등의 선물 가격 정보를 주기적으로 수집하여 일단위 시계열 데이터 DB를 구축합니다.<br>
 또한 원하는 종목과 가격 정보를 기간 단위로 조회할 수 있는 Restful API 구축합니다.
 
+## API Spec
+
+### `GET /futures/{stock}`
+
+- Desc: stock의 한 달 가격 정보를 반환
+- Return: [Futures](###Futures) Array
+
+### `GET /futures/{stock}/{start_date}/{end_date}`
+
+- Desc: stock의 요청된 기간의 가격 정보를 반환
+- Return: [Futures](###Futures) Array
+
 ### Futures
 
 | property | Type | 비고 |
@@ -13,15 +25,3 @@
 | low | number | - |
 | close | number | - |
 | volume | number | - |
-
-## API Spec
-
-### `GET /futures/{stock}`
-
-- Desc: stock의 한 달 가격 정보를 반환
-- Return Type: **Futures** Array
-
-### `GET /futures/{stock}/{start_date}/{end_date}`
-
-- Desc: stock의 요청된 기간의 가격 정보를 반환
-- Return Type: **Futures** Array
