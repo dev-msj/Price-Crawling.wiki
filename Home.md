@@ -5,7 +5,7 @@
 
 | property | Type | 비고 |
 | :---: | :---: | :---: |
-| futures_idx | number | timestamp(뒤 3자리 스킵) |
+| futures_id | number | timestamp(뒤 3자리 스킵) |
 | futures_name | string | - |
 | date | string | yyyy-mm-dd |
 | open | number | - |
