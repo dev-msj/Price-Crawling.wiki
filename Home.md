@@ -5,7 +5,7 @@
 
 | property | Type | 비고 |
 | :---: | :---: | :---: |
-| stock_idx | number | timestamp(뒤 4자리 스킵) |
+| stock_idx | number | timestamp(뒤 3자리 스킵) |
 | stock_name | string | - |
 | date | string | yyyy-mm-dd |
 | open | number | - |
