@@ -3,14 +3,14 @@
 
 ## API Spec
 
-### `GET /futures/{stock}`
+### `GET /futures/{futures_name}`
 
-- Desc: stock의 한 달 가격 정보를 반환
+- Desc: futures_name의 한 달 가격 정보를 반환
 - Return: **Futures** Array
 
-### `GET /futures/{stock}/{start_date}/{end_date}`
+### `GET /futures/{futures_name}/{start_date}/{end_date}`
 
-- Desc: stock의 요청된 기간의 가격 정보를 반환
+- Desc: futures_name의 요청된 기간의 가격 정보를 반환
 - Return: **Futures** Array
 
 ---
@@ -22,8 +22,8 @@
 | futures_id | number | timestamp(뒤 3자리 스킵) |
 | futures_name | string | - |
 | futures_date | string | yyyy-mm-dd |
-| open | number | - |
-| high | number | - |
-| low | number | - |
-| close | number | - |
+| open_price | number | - |
+| high_price | number | - |
+| low_price | number | - |
+| close_price | number | - |
 | volume | number | - |
