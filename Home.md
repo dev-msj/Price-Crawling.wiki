@@ -6,14 +6,16 @@
 ### `GET /futures/{stock}`
 
 - Desc: stock의 한 달 가격 정보를 반환
-- Return: [Futures](###Futures) Array
+- Return: **Futures** Array
 
 ### `GET /futures/{stock}/{start_date}/{end_date}`
 
 - Desc: stock의 요청된 기간의 가격 정보를 반환
-- Return: [Futures](###Futures) Array
+- Return: **Futures** Array
 
-### Futures
+---
+
+***Futures***
 
 | property | Type | 비고 |
 | :---: | :---: | :---: |
