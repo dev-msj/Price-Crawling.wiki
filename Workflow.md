@@ -1,6 +1,6 @@
 ## 조회
 
-![image](https://github.com/dev-msj/Price-Crawling/assets/43961064/0d8a48af-6cfe-4dff-ad30-908deab92657)
+![image](https://github.com/dev-msj/Price-Crawling/assets/43961064/6377cd86-a399-499d-9205-575cfb4520e4)
 
 ## 시계열 데이터 구축 스케줄러
 
