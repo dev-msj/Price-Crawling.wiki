@@ -4,4 +4,4 @@
 
 ## 시계열 데이터 구축 스케줄러
 
-![image](https://github.com/dev-msj/Price-Crawling/assets/43961064/029a8c20-cf90-4d67-b55f-8ed4035773ca)
+![image](https://github.com/dev-msj/Price-Crawling/assets/43961064/1ca07a75-c091-4c9c-b826-574b7c4643a0)
