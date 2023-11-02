@@ -13,6 +13,11 @@
 - Desc: futures_name의 요청된 기간의 가격 정보를 반환
 - Return: **Futures** Array
 
+### `POST /futures`
+
+- Desc: 선물 주식 데이터 업데이트 작업 요청
+- Return: "success" || Error Message
+
 ---
 
 ***Futures***
